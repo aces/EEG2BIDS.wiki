@@ -1,0 +1,27 @@
+Welcome to the EEG2BIDS wiki!
+
+This tool is designed to run on windows and mac and make BIDS conversion of data easier for non-technical users. 
+
+In Scope: 
+
+* EDF files
+* Template for ieeg.json and eeg.json can be found here. This is a subset of all recommended/required fields -- Required fields are asked directly by the Wizard (Frequency, etc) 
+* The wizard runs on one Task at a time -- continuous or discontinuous - that captures the same experimental context/setup. Any changein e.g. channels should mark the start of a new "task"
+* For a session with multiple "tasks" -- these must be combined manually by putting all files under the same sessionfolder, and creating a single (merged) scans.tsv file
+* 
+
+
+
+* Validation of any BIDS directory (even MRI) can be done under the Validate tab
+
+
+Out of scope / future roadmap
+
+* any validation or conversion not supported by the MNE-BIDS libraries. 
+* Creating a candidate and visit in LORIS (release 2?) 
+* running BIDS validator on annotations files - no spec has been published for BEP021, so the MNE-BIDS library does not validate these files, but if supplied they will be included
+
+
+Note: 
+Please cite this tool: 
+Please also cite MNE-BIDS for the core library
