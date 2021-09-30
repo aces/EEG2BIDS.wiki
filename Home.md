@@ -21,7 +21,7 @@ Out of scope / future roadmap
 * Creating a candidate and visit in LORIS (release 2?) 
 * running BIDS validator on annotations files - no spec has been published for BEP021, so the MNE-BIDS library does not validate these files, but if supplied they will be included
 
-Developer procedures for the Sleep Atlas
+## Developer procedures for the Sleep Atlas
 * Updating the Version number
 * Issuing a new .exe release 
 
