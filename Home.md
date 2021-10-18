@@ -25,6 +25,10 @@ Out of scope / future roadmap
 * Updating the Version number
 * Issuing a new .exe release 
 
+Caveats: 
+
+The NAME field in dataset_description.json will always be the PatientID_SessionLabel (and for LORIS: PSCID_VisitLabel)
+Note that since the Wizard can only process one task at a time, this Name will be the same for multiple output folders.  You may wish to add `taskname` in this field for this reason. 
 
 Note: 
 Please cite this tool: 
