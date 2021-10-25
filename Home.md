@@ -24,8 +24,9 @@ Out of scope / future roadmap
 
 Caveats: 
 
-The NAME field in dataset_description.json will be the PatientID_SessionLabel (and for LORIS: PSCID_VisitLabel)
+* The NAME field in dataset_description.json will be the PatientID_SessionLabel (and for LORIS: PSCID_VisitLabel)
 Note that since the Wizard can only process one task at a time, this Name will be the same for multiple output folders.  You may wish to add `taskname` in this field for this reason. 
+* Not all BIDS default values are checked.  e.g. if a user types `n\a` instead of `n/a`, this tool may not catch it. 
 
 Note: 
 Please cite this tool: 
