@@ -18,7 +18,7 @@ This tool is designed to run on Windows and mac and make BIDS conversion of data
 ### Out of scope / future roadmap
 
 * split files, other validation or conversion not supported by the MNE-BIDS libraries. 
-* Creating a candidate and visit in LORIS -- Needs refactoring since every time the validate tab is clicked a candidate is created. 
+* Creating a candidate in LORIS -- Option hidden from Config panel.  Needs refactoring since every time the Validate tab is clicked a candidate is created.  (?and visit?)
 * running BIDS validator on annotations files - no spec has been published for BEP021, so the MNE-BIDS library does not validate these files, but if supplied they will be included
 
 #### Caveats: 
