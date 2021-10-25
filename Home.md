@@ -1,6 +1,8 @@
 Welcome to the EEG2BIDS wiki!
 
-This tool is designed to run on windows and mac and make BIDS conversion of data easier for non-technical users. 
+This tool is designed to run on Windows and mac and make BIDS conversion of data easier for non-technical users. 
+* Windows release is available at: https://github.com/aces/EEG2BIDS/releases/
+* Mac needs to be built from scratch (see Readme)
 
 ### In Scope: 
 
@@ -24,9 +26,11 @@ This tool is designed to run on windows and mac and make BIDS conversion of data
 Note that since the Wizard can only process one task at a time, this Name will be the same for multiple output folders.  You may wish to add `taskname` in this field for this reason. 
 * Not all BIDS default values are checked.  e.g. if a user types `n\a` instead of `n/a`, this tool may not catch it. 
 
-## Developer procedures for the Sleep Atlas
-* Updating the Version number
-* Issuing a new .exe release 
+## Developer procedures for new versions
+
+#### Updating the Version number
+
+#### Issuing a new .exe release (for Windows)
 
 ### Citation: 
 How to cite this tool: 
