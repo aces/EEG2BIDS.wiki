@@ -2,7 +2,7 @@ Welcome to the EEG2BIDS wiki!
 
 This tool is designed to run on windows and mac and make BIDS conversion of data easier for non-technical users. 
 
-In Scope: 
+### In Scope: 
 
 * EDF files
 * Template for ieeg.json and eeg.json can be found here. This is a subset of all recommended/required fields -- Required fields are asked directly by the Wizard (Frequency, etc) 
@@ -12,22 +12,22 @@ In Scope:
 * Validation of any BIDS directory (even MRI) can be done under the Validate tab
 * LORIS project users can log into a LORIS to verify the IDs (PSCID and DCCID).  
 
-Out of scope / future roadmap
+### Out of scope / future roadmap
 
 * split files, other validation or conversion not supported by the MNE-BIDS libraries. 
 * Creating a candidate and visit in LORIS -- Needs refactoring since every time the validate tab is clicked a candidate is created. 
 * running BIDS validator on annotations files - no spec has been published for BEP021, so the MNE-BIDS library does not validate these files, but if supplied they will be included
 
+#### Caveats: 
+
+* The NAME field in `dataset_description.json` will be the PatientID_SessionLabel (and for LORIS: PSCID_VisitLabel)
+Note that since the Wizard can only process one task at a time, this Name will be the same for multiple output folders.  You may wish to add `taskname` in this field for this reason. 
+* Not all BIDS default values are checked.  e.g. if a user types `n\a` instead of `n/a`, this tool may not catch it. 
+
 ## Developer procedures for the Sleep Atlas
 * Updating the Version number
 * Issuing a new .exe release 
 
-Caveats: 
-
-* The NAME field in dataset_description.json will be the PatientID_SessionLabel (and for LORIS: PSCID_VisitLabel)
-Note that since the Wizard can only process one task at a time, this Name will be the same for multiple output folders.  You may wish to add `taskname` in this field for this reason. 
-* Not all BIDS default values are checked.  e.g. if a user types `n\a` instead of `n/a`, this tool may not catch it. 
-
-Note: 
-Please cite this tool: 
+### Citation: 
+How to cite this tool: 
 Please also cite MNE-BIDS for the core library
