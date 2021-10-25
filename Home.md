@@ -1,4 +1,5 @@
 Welcome to the EEG2BIDS wiki!
+This tool has also been called PyCat by the dev team at the McGill Centre for Integrative Neuroscience 
 
 This tool is designed to run on Windows and mac and make BIDS conversion of data easier for non-technical users. 
 * Windows release is available at: https://github.com/aces/EEG2BIDS/releases/
