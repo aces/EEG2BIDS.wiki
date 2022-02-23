@@ -9,7 +9,10 @@ This tool is designed to run on Windows and mac and make BIDS conversion of data
 
 * EDF files
 * Template for ieeg.json and eeg.json can be found here. This is a subset of all recommended/required fields -- Required fields are asked directly by the Wizard (Frequency, etc) 
-* The wizard runs on one Task at a time -- continuous or discontinuous - that captures the same experimental context/setup. Any changein e.g. channels should mark the start of a new "task"
+* The wizard currently runs only one Task at a time -- continuous or discontinuous - that captures the same experimental context/setup. Any change in e.g. channels should mark the start of a new "task"
+* The wizard can process a single task with multiple runs (see [BIDS definition](https://bids-specification.readthedocs.io/en/stable/02-common-principles.html#definitions)) in one go.  For these multi-run tasks, add the -run1, -run2 suffix for each input file to identify them, e.g. :  
+> [filename1] = SubjectID_VisitLabel_task01-run1.edf<br>
+> [filename2] = SubjectID_VisitLabel_task01-run2.edf
 * For a session with multiple "tasks" -- these must be combined manually by putting all files under the same sessionfolder, and creating a single (merged) scans.tsv file
 * JSON files provided by user will be checked/flagged for JSON formatting issues. Spaces and special chars are stripped/disabled where possible. 
 * Validation of any BIDS directory (even MRI) can be done under the Validate tab
